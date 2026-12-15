@@ -8,10 +8,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/nurulsyafiqa307-wq/inventaris"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-inventaris-dark.svg"><img src="assets/project-inventaris-light.svg" width="49%" alt="inventaris"></picture></a>&nbsp;<a href="https://github.com/nurulsyafiqa307-wq/web-sekolah"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-web-sekolah-dark.svg"><img src="assets/project-web-sekolah-light.svg" width="49%" alt="web-sekolah"></picture></a>
-
-<a href="https://github.com/nurulsyafiqa307-wq/sistem_informasi_pengelolaan-pkl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sistem-informasi-pengelolaan-pkl-dark.svg"><img src="assets/project-sistem-informasi-pengelolaan-pkl-light.svg" width="49%" alt="sistem_informasi_pengelolaan-pkl"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>

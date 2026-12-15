@@ -1,0 +1,173 @@
+{
+ "key": "4a4cf990",
+ "stars": 0,
+ "contributions": 52,
+ "repos": 4,
+ "followers": 2,
+ "languages": [
+  [
+   "JavaScript",
+   13845180
+  ],
+  [
+   "CSS",
+   5027952
+  ],
+  [
+   "HTML",
+   2813395
+  ],
+  [
+   "Blade",
+   1250019
+  ],
+  [
+   "PHP",
+   451616
+  ],
+  [
+   "SCSS",
+   246879
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 15,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 3
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "nurulsyafiqa307-wq",
+   "url": "https://github.com/nurulsyafiqa307-wq/nurulsyafiqa307-wq",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "inventaris",
+   "url": "https://github.com/nurulsyafiqa307-wq/inventaris",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Blade",
+   "topics": []
+  },
+  {
+   "name": "web-sekolah",
+   "url": "https://github.com/nurulsyafiqa307-wq/web-sekolah",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "sistem_informasi_pengelolaan-pkl",
+   "url": "https://github.com/nurulsyafiqa307-wq/sistem_informasi_pengelolaan-pkl",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Blade",
+   "topics": []
+  }
+ ]
+}
