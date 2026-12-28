@@ -1,5 +1,5 @@
 {
- "key": "19add2cf",
+ "key": "908fadee",
  "stars": 0,
  "contributions": 52,
  "repos": 4,
@@ -109,9 +109,13 @@
    {
     "c": 0,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
